@@ -2,7 +2,7 @@
     "enable_group_member_info": {
         "description": "群成员信息工具",
         "type": "bool",
-        "default": false,
+        "default": true,
         "hint": "开启后，LLM可以在群聊中获取和bot对话过的成员的信息。"
     }, 
     "self_info": {
